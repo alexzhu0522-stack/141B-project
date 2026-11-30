@@ -1,0 +1,15 @@
+# macOS system files
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+
+# Uncompressed datasets
+data/raw/*.csv
+data/processed/*.csv
+
+# Environment and credentials
+.env
